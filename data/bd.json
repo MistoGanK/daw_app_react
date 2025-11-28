@@ -1,0 +1,29 @@
+{
+  "asignaturas": [
+    {
+      "id":"1",
+      "nombre": "Desarollo Web en Entorno Cliente",
+      "horas_totales": 125,
+      "idioma":"Catalán"
+    },
+    {
+      "id":"2",
+      "nombre": "Desarollo Web en Entorno Servidor",
+      "horas_totales": 160,
+      "idioma":"Ingles"
+    },
+    {
+      "id":"3",
+      "nombre": "Despliegue de aplicaciones web",
+      "horas_totales": 90,
+      "idioma":"Catalán"
+      
+    },
+    {
+      "id":"4",
+      "nombre": "Diseño de interfiezies web",
+      "horas_totales": 100,
+      "idioma":"Catalán"
+    }
+  ]
+}
